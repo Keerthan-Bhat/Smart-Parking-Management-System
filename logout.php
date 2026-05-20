@@ -1,0 +1,7 @@
+<?php
+// Session Termination Page
+require_once __DIR__ . '/includes/auth.php';
+Auth::logout();
+header("Location: index.php");
+exit;
+?>

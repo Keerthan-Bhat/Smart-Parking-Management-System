@@ -1,0 +1,20 @@
+# Ignore local environment config (contains API keys and DB credentials)
+config.php
+
+# Ignore uploaded files / user content
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE config
+.vscode/
+.idea/
+*.suo
+*.user
+
+# PHP logs
+*.log
+error_log
