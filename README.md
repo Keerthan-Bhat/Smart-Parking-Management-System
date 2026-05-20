@@ -134,7 +134,8 @@ define('GEMINI_API_KEY', 'YOUR_API_KEY_HERE');
 
 ## 📸 Screenshots
 
-> _Screenshots can be added here once running locally._
+<img width="1893" height="900" alt="image" src="https://github.com/user-attachments/assets/d5eb3717-555a-4222-afbe-66975c5a102e" />
+
 
 ---
 
